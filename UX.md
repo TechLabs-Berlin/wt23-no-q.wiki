@@ -1,5 +1,3 @@
-# UX
-
 ### Team: 
 * Alice Mendeleyeva
 * Vasilisa Pugacheva
