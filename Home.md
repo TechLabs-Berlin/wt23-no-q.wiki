@@ -1,6 +1,12 @@
 
 # UX Research
 
+## Competitive Analysis
+
+Some competitive analysis was conducted to investigate existing solutions to the idea. Most of the ideas are not user-friendly, or are predominantly in the US. 
+
+A table addressing a few key details can be found [here] (https://www.notion.so/aliceemend/Competitive-analysis-adb16bf6449f46e8ba76601f68d6c6ef)
+
 ## Online Survey
 
 
